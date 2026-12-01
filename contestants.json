@@ -1,0 +1,10 @@
+[
+{"id":"c01","title":"Jack Santa Claus","desc":"Rojo con murciélagos y gorro navideño","img":"images/sweater1.jpg"},
+{"id":"c02","title":"Llama navideña","desc":"Tejido clásico con llama y bufanda","img":"images/sweater2.jpg"},
+{"id":"c03","title":"I come in peace","desc":"Negro estilo ugly sweater con renos","img":"images/sweater3.jpg"},
+{"id":"c04","title":"Reno de peluche","desc":"Suéter blanco esponjoso con cintillo de astas","img":"images/sweater4.jpg"},
+{"id":"c05","title":"Merry Grinchmas","desc":"Celeste con moños y perlitas","img":"images/sweater5.jpg"},
+{"id":"c06","title":"Perritos 12-25","desc":"Tejido con perritos, lentejuelas y brillos","img":"images/sweater6.jpg"},
+{"id":"c07","title":"Grinch amarillo","desc":"Terciopelo amarillo con Grinch","img":"images/sweater7.jpg"},
+{"id":"c08","title":"Rojo con copos de nieve","desc":"Top rojo con copos brillantes y gorro de Santa","img":"images/sweater8.jpg"}
+]
