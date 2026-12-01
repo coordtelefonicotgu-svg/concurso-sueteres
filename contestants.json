@@ -82,5 +82,11 @@
   "title": "Gorro Ho Ho",
   "desc": "Gorro navideño con estilo gatuno",
   "img": "images/sweater14.jpg"
+ },
+ {
+  "id": "c15",
+  "title": "Camiseta Grinch",
+  "desc": "Camiseta verde con cara del Grinch",
+  "img": "images/sweater15.jpg"
  }
 ]
