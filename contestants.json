@@ -88,5 +88,11 @@
   "title": "Camiseta Grinch",
   "desc": "Camiseta verde con cara del Grinch",
   "img": "images/sweater15.jpg"
+ },
+ {
+  "id": "c16",
+  "title": "Polo Santa Claus",
+  "desc": "Polo negro con cuello rojo y Santa bordado",
+  "img": "images/sweater16.jpg"
  }
 ]
